@@ -1,0 +1,37 @@
+{
+  "brand_name": "Nexel Desk Demo",
+  "support_handle": "@support_demo",
+  "working_hours": "Daily 09:00-22:00 UTC",
+  "min_usd": 50,
+  "max_usd": 25000,
+  "spread_buy_pct": 2.5,
+  "spread_sell_pct": 2.0,
+  "usd_to_rub_fallback": 95.0,
+  "fiat_methods": [
+    "SEPA / Bank Wire",
+    "Wise",
+    "Local Card Transfer"
+  ],
+  "pairs": {
+    "USDT": {
+      "coingecko_id": "tether",
+      "fallback_usd": 1.0
+    },
+    "TON": {
+      "coingecko_id": "the-open-network",
+      "fallback_usd": 5.2
+    },
+    "SOL": {
+      "coingecko_id": "solana",
+      "fallback_usd": 195.0
+    },
+    "BTC": {
+      "coingecko_id": "bitcoin",
+      "fallback_usd": 98000.0
+    },
+    "ETH": {
+      "coingecko_id": "ethereum",
+      "fallback_usd": 3600.0
+    }
+  }
+}
